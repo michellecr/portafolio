@@ -1,0 +1,8 @@
+---
+import Gallery from '../components/Gallery.svelte';
+import portfolio from '../../../content/portfolio.json';
+import site from '../../../content/site.json';
+import '../../../assets/style.css';
+const raw='https://raw.githubusercontent.com/michellecr/portafolio/feature/astro-svelte/';
+---
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>Portafolio - Michelle Cepeda</title></head><body><header class="top"><a class="brand" href="/"><img class="brand-logo" src={raw+'assets/logo-vector.svg'} alt="Michelle Cepeda Fotografía"/></a><nav><a href="https://michellecepeda.com/">Inicio</a><a class="active" href="/">Portafolio</a><a href="https://michellecepeda.com/servicios.html">Servicios</a><a href="https://michellecepeda.com/contacto.html">Contacto</a></nav></header><main class="page"><Gallery client:load groups={portfolio.groups} intro={site.portfolio}/></main><footer>{site.footer?.copyright}</footer></body></html>
