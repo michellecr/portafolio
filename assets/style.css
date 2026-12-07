@@ -36,3 +36,36 @@ body.lightbox-open{overflow:hidden}
 #portfolioRail[hidden],
 .page-intro[hidden]{display:none!important}
 .portfolio-gallery-view{display:block!important}
+
+/* Portafolio: categorias centradas en filas, sin desplazamiento horizontal.
+   No modifica el mosaico ni el lightbox de cada galeria. */
+#portfolioRail.portfolio-rail{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-start;
+  gap:40px 30px;
+  overflow:visible;
+  scroll-snap-type:none;
+  padding:10px 0 30px;
+}
+#portfolioRail .group-card{
+  flex:0 0 calc((100% - 90px)/4);
+  min-width:0;
+  max-width:none;
+  scroll-snap-align:none;
+}
+@media(max-width:1100px){
+  #portfolioRail.portfolio-rail{gap:34px 24px}
+  #portfolioRail .group-card{flex-basis:calc((100% - 48px)/3)}
+}
+@media(max-width:760px){
+  #portfolioRail.portfolio-rail{gap:28px 18px}
+  #portfolioRail .group-card{flex-basis:calc((100% - 18px)/2)}
+  #portfolioRail .group-card h3{font-size:21px}
+}
+@media(max-width:430px){
+  #portfolioRail.portfolio-rail{gap:24px 14px}
+  #portfolioRail .group-card{flex-basis:calc((100% - 14px)/2)}
+  #portfolioRail .group-card h3{font-size:19px}
+}
