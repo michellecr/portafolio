@@ -118,7 +118,7 @@ if(rail){
         });
       };
 
-      const openGroup=(g)=>{
+      const openGroup=(g,parent=null)=>{
         document.querySelectorAll('.portfolio-gallery-view').forEach(el=>el.remove());
         const photos=(g.photos&&g.photos.length)?g.photos:[{image:g.cover,title:g.title,caption:''}];
 
@@ -145,7 +145,7 @@ if(rail){
         back.type='button';
         back.innerHTML='<span aria-hidden="true">←</span> Volver al portafolio';
         back.onclick=()=>{
-          renderGroups();
+          if(parent)openGroup(parent);else renderGroups();
           window.scrollTo({top:0,behavior:'smooth'});
         };
 
@@ -160,7 +160,10 @@ if(rail){
         header.append(back,headingWrap);
 
         const grid=document.createElement('div');
-        grid.className='portfolio-masonry';
+        grid.className='portfolio-justified';
+        const sessions=(g.sessions||[]).filter(s=>s.visible!==false);
+        if(sessions.length){grid.className='session-grid';sessions.forEach(s=>{const b=document.createElement('button');b.className='session-card';const im=document.createElement('img');im.src=mediaPath(s.cover||s.photos?.[0]?.image);im.alt=s.title||'';const label=document.createElement('span');label.textContent=s.title;b.append(im,label);b.onclick=()=>openGroup(s,g);grid.append(b);});}
+        const photoGrid=document.createElement('div');photoGrid.className='portfolio-justified';
 
         photos.forEach((p,i)=>{
           const button=document.createElement('button');
@@ -178,10 +181,10 @@ if(rail){
 
           button.appendChild(photo);
           button.onclick=()=>openPhoto(photos,i);
-          grid.appendChild(button);
+          photoGrid.appendChild(button);photo.onload=()=>{button.style.flexGrow=photo.naturalWidth/photo.naturalHeight;button.style.flexBasis=(220*photo.naturalWidth/photo.naturalHeight)+'px';};
         });
 
-        galleryView.append(header,grid);
+        galleryView.append(header);if(sessions.length)galleryView.append(grid);if(g.photos?.length||!sessions.length)galleryView.append(photoGrid);
         page.appendChild(galleryView);
         window.scrollTo({top:0,behavior:'smooth'});
       };
