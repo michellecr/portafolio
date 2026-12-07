@@ -2,7 +2,7 @@
 backend:
   name: github
   repo: michellecr/portafolio
-  branch: main
+  branch: feature/editor-visual-galerias
   auth_methods: [token]
 
 site_url: https://michellecr.github.io/portafolio/
