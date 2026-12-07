@@ -138,20 +138,10 @@
       ]
     },
     {
-      "title": "Historias",
+      "title": "Bodas",
       "visible": true,
-      "cover": "/portafolio/uploads/foto-1-20260908-020034-01-d717b127.jpg",
+      "cover": "/portafolio/uploads/foto-31.jpg",
       "photos": [
-        {
-          "image": "/portafolio/uploads/foto-1-2.jpg",
-          "title": "",
-          "caption": "Sesión de embarazo en pareja"
-        },
-        {
-          "image": "/portafolio/uploads/foto-24.jpg",
-          "title": "",
-          "caption": "Sesión de embarazo en pareja"
-        },
         {
           "image": "/portafolio/uploads/foto-12.jpg",
           "title": "",
@@ -186,6 +176,23 @@
           "image": "/portafolio/uploads/foto-34.jpg",
           "title": "",
           "caption": "Matrimonio Civil"
+        }
+      ]
+    },
+    {
+      "title": "Familia",
+      "visible": true,
+      "cover": "/portafolio/uploads/foto-1-20260908-020034-01-d717b127.jpg",
+      "photos": [
+        {
+          "image": "/portafolio/uploads/foto-1-2.jpg",
+          "title": "",
+          "caption": "Sesión de embarazo en pareja"
+        },
+        {
+          "image": "/portafolio/uploads/foto-24.jpg",
+          "title": "",
+          "caption": "Sesión de embarazo en pareja"
         },
         {
           "image": "/portafolio/uploads/foto-1-20260908-020105-01-cdc21c2e.jpg",
@@ -196,68 +203,6 @@
           "image": "/portafolio/uploads/foto-2-20260908-020336-01-25b543ce.jpg",
           "title": "",
           "caption": "Sesión de cumpleaños infantil"
-        }
-      ]
-    },
-    {
-      "title": "Viajes",
-      "visible": true,
-      "cover": "/portafolio/uploads/img_1691.jpg",
-      "photos": [
-        {
-          "image": "/portafolio/uploads/img_3845.jpg",
-          "title": "",
-          "caption": "Milano, Italia"
-        },
-        {
-          "image": "/portafolio/uploads/img_4693.jpg",
-          "title": "",
-          "caption": "Edimburgo, Escocia"
-        },
-        {
-          "image": "/portafolio/uploads/img_5853.jpg",
-          "title": "",
-          "caption": "Londres, Inglaterra"
-        },
-        {
-          "image": "/portafolio/uploads/img_5569.jpg",
-          "title": "",
-          "caption": "París, Francia"
-        },
-        {
-          "image": "/portafolio/uploads/img_3017.jpg",
-          "title": "",
-          "caption": "Estocolmo, Suecia"
-        },
-        {
-          "image": "/portafolio/uploads/img_3521.jpg",
-          "title": "",
-          "caption": "Budapest, Hungría"
-        },
-        {
-          "image": "/portafolio/uploads/img_6067.jpg",
-          "title": "",
-          "caption": "París, Francia."
-        },
-        {
-          "image": "/portafolio/uploads/img_1811.jpg",
-          "title": "",
-          "caption": "Cracovia, Polonia"
-        },
-        {
-          "image": "/portafolio/uploads/img_5761.jpg",
-          "title": "",
-          "caption": "Londres, Inglaterra"
-        },
-        {
-          "image": "/portafolio/uploads/img_6291.jpg",
-          "title": "",
-          "caption": "Brujas, Bélgica"
-        },
-        {
-          "image": "/portafolio/uploads/img_6149-20260907-155425-01-1e401d88.jpg",
-          "title": "",
-          "caption": "París, Francia"
         }
       ]
     },
@@ -390,6 +335,74 @@
           "image": "/portafolio/uploads/foto-4-20261104-121843-01-1718b7f9.jpg",
           "title": "",
           "caption": ""
+        }
+      ]
+    },
+    {
+      "title": "Moda y editorial",
+      "visible": true,
+      "cover": "",
+      "photos": []
+    },
+    {
+      "title": "Viajes",
+      "visible": true,
+      "cover": "/portafolio/uploads/img_1691.jpg",
+      "photos": [
+        {
+          "image": "/portafolio/uploads/img_3845.jpg",
+          "title": "",
+          "caption": "Milano, Italia"
+        },
+        {
+          "image": "/portafolio/uploads/img_4693.jpg",
+          "title": "",
+          "caption": "Edimburgo, Escocia"
+        },
+        {
+          "image": "/portafolio/uploads/img_5853.jpg",
+          "title": "",
+          "caption": "Londres, Inglaterra"
+        },
+        {
+          "image": "/portafolio/uploads/img_5569.jpg",
+          "title": "",
+          "caption": "París, Francia"
+        },
+        {
+          "image": "/portafolio/uploads/img_3017.jpg",
+          "title": "",
+          "caption": "Estocolmo, Suecia"
+        },
+        {
+          "image": "/portafolio/uploads/img_3521.jpg",
+          "title": "",
+          "caption": "Budapest, Hungría"
+        },
+        {
+          "image": "/portafolio/uploads/img_6067.jpg",
+          "title": "",
+          "caption": "París, Francia."
+        },
+        {
+          "image": "/portafolio/uploads/img_1811.jpg",
+          "title": "",
+          "caption": "Cracovia, Polonia"
+        },
+        {
+          "image": "/portafolio/uploads/img_5761.jpg",
+          "title": "",
+          "caption": "Londres, Inglaterra"
+        },
+        {
+          "image": "/portafolio/uploads/img_6291.jpg",
+          "title": "",
+          "caption": "Brujas, Bélgica"
+        },
+        {
+          "image": "/portafolio/uploads/img_6149-20260907-155425-01-1e401d88.jpg",
+          "title": "",
+          "caption": "París, Francia"
         }
       ]
     }
