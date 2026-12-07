@@ -1,0 +1,31 @@
+name: Compare previews (no deployment)
+on:
+  push:
+    branches: [feature/astro-svelte]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node --check assets/app.js
+      - run: npm install --no-audit --no-fund
+        working-directory: comparison
+      - run: npm run build
+        working-directory: comparison
+      - run: |
+          mkdir -p preview/A preview/B
+          cp -r assets content uploads admin preview/A/
+          cp portfolio.html preview/A/index.html
+          cp -r comparison/dist/. preview/B/
+          cp -r admin preview/B/
+          printf 'Run python -m http.server 8000 in this folder. Open http://localhost:8000/A/ and http://localhost:8000/B/ . Editors: /A/admin/galerias.html and /B/admin/galerias.html (demo only).\n' > preview/README.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: comparison-preview
+          path: preview/
