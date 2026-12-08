@@ -1,8 +1,9 @@
 ---
-import Gallery from '../components/Gallery.svelte';
-import portfolio from '../../../content/portfolio.json';
+import Base from '../layouts/Base.astro';
+import Photo from '../components/OptimizedPhoto.astro';
 import site from '../../../content/site.json';
-import '../../../assets/style.css';
-const raw='https://raw.githubusercontent.com/michellecr/portafolio/feature/astro-svelte/';
+import home from '../../../content/home.json';
+const h=site.home;
+const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
 ---
-<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><title>Portafolio - Michelle Cepeda</title></head><body><header class="top"><a class="brand" href="/"><img class="brand-logo" src={raw+'assets/logo-vector.svg'} alt="Michelle Cepeda Fotografía"/></a><nav><a href="https://michellecepeda.com/">Inicio</a><a class="active" href="/">Portafolio</a><a href="https://michellecepeda.com/servicios.html">Servicios</a><a href="https://michellecepeda.com/contacto.html">Contacto</a></nav></header><main class="page"><Gallery client:load groups={portfolio.groups} intro={site.portfolio}/></main><footer>{site.footer?.copyright}</footer></body></html>
+<Base title="Inicio" active="Inicio"><main><section class="hero"><div class="hero-copy"><p class="eyebrow">{h.eyebrow}</p><h1 class="home-split-title">{h.title}</h1><p>{h.intro}</p><a class="button" href={base+'portafolio/'}>{h.button}</a></div><Photo path={home.hero} alt={home.hero_alt} class="hero-img"/></section><section class="home-services-strip"><div class="services-strip-grid">{[1,2,3,4].map(i=><div class="service-row"><span class:list={['service-icon',i%2?'icon-pink':'icon-purple']} aria-hidden="true">◇</span><p>{h['service_'+i]}</p></div>)}</div></section><section class="about about-redesign"><div class="about-copy"><p class="eyebrow pink">{h.about_eyebrow}</p><h2>{h.about_title}</h2>{h.about_text.split('\n\n').map(p=><p>{p}</p>)}</div><div class="portrait-wrap"><Photo path={home.photographer} alt={home.photographer_alt} class="portrait"/></div></section></main></Base>
