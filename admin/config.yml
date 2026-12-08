@@ -5,8 +5,8 @@ backend:
   branch: main
   auth_methods: [token]
 
-site_url: https://michellecepeda.com/
-display_url: https://michellecepeda.com/
+site_url: https://www.michellecepeda.com/
+display_url: https://www.michellecepeda.com/
 media_folder: /uploads
 public_folder: /uploads
 media_libraries:
