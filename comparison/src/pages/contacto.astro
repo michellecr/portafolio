@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../../../content/site.json';
+const c=site.contact;
+---
+<Base title="Contacto" active="Contacto"><main class="page"><div class="simple-grid"><div><p class="eyebrow pink">{c.eyebrow}</p><h1>{c.title}</h1><p>{c.intro}</p></div><form class="contact-form" id="contact" data-email={site.footer.email_address}><input name="nombre" placeholder={c.name_placeholder} required/><input name="email" type="email" placeholder={c.email_placeholder} required/><textarea name="mensaje" placeholder={c.message_placeholder} required></textarea><button class="button" type="submit">{c.button}</button><p id="result" role="status"></p></form></div></main></Base><script>document.querySelector('#contact')?.addEventListener('submit',e=>{e.preventDefault();const f=e.currentTarget;const d=new FormData(f);location.href='mailto:'+f.dataset.email+'?subject='+encodeURIComponent('Consulta fotográfica de '+d.get('nombre'))+'&body='+encodeURIComponent(d.get('mensaje')+'\n\nEmail: '+d.get('email'));document.querySelector('#result').textContent='Se abrirá tu aplicación de correo para enviar la consulta.'})</script>

@@ -1,0 +1,7 @@
+---
+import {Image} from 'astro:assets';
+const {path,alt='',class:className}=Astro.props;
+const images=import.meta.glob('../../../uploads/*',{eager:true,import:'default'});
+const image=images['../../../uploads/'+path.split('/').pop()];
+---
+{image?<Image src={image} alt={alt} class={className} widths={[480,960,1440]} sizes="(max-width: 760px) 100vw, 50vw" format="webp"/>:<img src={path} alt={alt} class={className}/>}

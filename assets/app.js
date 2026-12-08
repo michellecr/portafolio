@@ -50,11 +50,11 @@ if(rail){
       const page=document.querySelector('main.page');
       const intro=document.querySelector('.page-intro');
       let active=[];
-      let idx=0;
+      let idx=0;let zoomed=false;const counter=document.createElement('span');counter.style.cssText='position:absolute;top:16px;left:16px;color:white;z-index:10';lb.append(counter);img.style.cursor='zoom-in';img.onclick=()=>{zoomed=!zoomed;img.style.transform=zoomed?'scale(2)':'';img.style.cursor=zoomed?'zoom-out':'zoom-in'};let touchX=0;lb.addEventListener('touchstart',e=>{touchX=e.changedTouches[0].clientX},{passive:true});lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-touchX;if(!zoomed&&Math.abs(dx)>60&&active.length){idx=(idx+(dx<0?1:-1)+active.length)%active.length;show()}},{passive:true});
       let galleryView=null;
 
       const show=()=>{
-        const p=active[idx];
+        zoomed=false;img.style.transform='';img.style.cursor='zoom-in';counter.textContent=(idx+1)+' / '+active.length;const p=active[idx];
         img.decoding='async';
         img.src=mediaPath(p?.image);
         title.textContent=p?.title||'';
@@ -118,9 +118,11 @@ if(rail){
         });
       };
 
-      const openGroup=(g)=>{
+      function rowPlan(photos,count,width,gap){const n=photos.length,target=width/(count*1.45),dp=Array(n+1).fill(Infinity),next=Array(n);dp[n]=0;for(let i=n-1;i>=0;i--){let sum=0;for(let k=1;k<=Math.min(count+1,n-i);k++){sum+=photos[i+k-1].ratio;const h=(width-gap*(k-1))/sum;const cost=Math.pow(Math.log(h/target),2)+0.10*Math.pow(k-count,2)+(i+k===n&&k===1&&n>1?0.7:0)+dp[i+k];if(cost<dp[i]){dp[i]=cost;next[i]=k}}}return next}
+      let galleryObserver;
+      const openGroup=(g,parent=null)=>{galleryObserver?.disconnect();
         document.querySelectorAll('.portfolio-gallery-view').forEach(el=>el.remove());
-        const photos=(g.photos&&g.photos.length)?g.photos:[{image:g.cover,title:g.title,caption:''}];
+        const blocks=g.blocks?.length?g.blocks:[{photos:g.photos||[],count:3}];const photos=blocks.flatMap(b=>b.photos||[]);
 
         if(galleryView){
           galleryView.remove();
@@ -145,7 +147,7 @@ if(rail){
         back.type='button';
         back.innerHTML='<span aria-hidden="true">←</span> Volver al portafolio';
         back.onclick=()=>{
-          renderGroups();
+          if(parent)openGroup(parent);else renderGroups();
           window.scrollTo({top:0,behavior:'smooth'});
         };
 
@@ -160,29 +162,14 @@ if(rail){
         header.append(back,headingWrap);
 
         const grid=document.createElement('div');
-        grid.className='portfolio-masonry';
-
-        photos.forEach((p,i)=>{
-          const button=document.createElement('button');
-          button.className='portfolio-photo';
-          button.type='button';
-          button.setAttribute('aria-label',`Ampliar fotografía ${i+1} de ${photos.length}`);
-
-          const photo=document.createElement('img');
-          photo.decoding='async';
-          photo.loading=i<4?'eager':'lazy';
-          photo.fetchPriority=i<4?'high':'low';
-          photo.src=mediaPath(p.image);
-          photo.alt=p.title||g.title||'Fotografía';
-          safeImage(photo);
-
-          button.appendChild(photo);
-          button.onclick=()=>openPhoto(photos,i);
-          grid.appendChild(button);
-        });
-
-        galleryView.append(header,grid);
-        page.appendChild(galleryView);
+        grid.className='portfolio-justified';
+        const sessions=(g.sessions||[]).filter(s=>s.visible!==false);
+        if(sessions.length){grid.className='session-grid';sessions.forEach(s=>{const b=document.createElement('button');b.className='session-card';const im=document.createElement('img');im.src=mediaPath(s.cover||s.blocks?.[0]?.photos?.[0]?.image||s.photos?.[0]?.image);im.alt=s.title||'';const label=document.createElement('span');label.textContent=s.title;b.append(im,label);b.onclick=()=>openGroup(s,g);grid.append(b);});}
+        const photoGrid=document.createElement('div');photoGrid.className='portfolio-blocks';
+        galleryView.append(header);if(sessions.length)galleryView.append(grid);galleryView.append(photoGrid);page.appendChild(galleryView);
+        const gap=Math.max(0,Math.min(20,Number(g.gap??4))),sectionGap=Math.max(0,Math.min(80,Number(g.sectionGap??40)));
+        const ratios=new Map();const layout=()=>{const width=photoGrid.clientWidth;if(width<30)return;photoGrid.replaceChildren();let offset=0;for(const block of blocks){const ps=block.photos||[];if(!ps.length)continue;const section=document.createElement('div');section.style.marginBottom=sectionGap+'px';const items=ps.map(p=>({ratio:ratios.get(p)||Number(p.ratio)||1.5}));const plan=rowPlan(items,Math.min(Math.max(1,Number(block.count)||3),width<600?2:6),width,gap);for(let i=0;i<ps.length;){const n=plan[i]||1,h=(width-gap*(n-1))/items.slice(i,i+n).reduce((a,p)=>a+p.ratio,0);const row=document.createElement('div');row.style.cssText='display:flex;gap:'+gap+'px;margin-bottom:'+gap+'px';for(let j=0;j<n;j++){const p=ps[i+j],index=offset+i+j,b=document.createElement('button'),im=document.createElement('img');b.type='button';b.className='portfolio-photo';b.style.cssText='flex:none;margin:0;padding:0;width:'+h*items[i+j].ratio+'px;height:'+h+'px';b.setAttribute('aria-label','Ampliar fotografía '+(index+1));im.src=mediaPath(p.image);im.alt=p.title||g.title;im.style.cssText='width:100%;height:100%;object-fit:contain;display:block';safeImage(im);b.append(im);b.onclick=()=>openPhoto(photos,index);row.append(b)}section.append(row);i+=n}photoGrid.append(section);offset+=ps.length}};
+        layout();galleryObserver=new ResizeObserver(layout);galleryObserver.observe(photoGrid);for(const p of photos){if(Number(p.ratio)>0)continue;const im=new Image();im.onload=()=>{ratios.set(p,im.naturalWidth/im.naturalHeight);if(photoGrid.isConnected)layout()};im.src=mediaPath(p.image)}
         window.scrollTo({top:0,behavior:'smooth'});
       };
 

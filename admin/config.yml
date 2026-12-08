@@ -5,10 +5,10 @@ backend:
   branch: main
   auth_methods: [token]
 
-site_url: https://michellecr.github.io/portafolio/
-display_url: https://michellecr.github.io/portafolio/
+site_url: https://www.michellecepeda.com/
+display_url: https://www.michellecepeda.com/
 media_folder: /uploads
-public_folder: /portafolio/uploads
+public_folder: /uploads
 media_libraries:
   default:
     config:
@@ -112,25 +112,3 @@ collections:
           - {label: Fotografía de la fotógrafa, name: photographer, widget: image}
           - {label: Texto alternativo fotógrafa, name: photographer_alt, widget: string, required: false}
 
-  - name: portfolio
-    label: Portafolio
-    files:
-      - name: groups
-        label: Grupos y fotografías
-        file: content/portfolio.json
-        fields:
-          - label: Grupos
-            name: groups
-            widget: list
-            summary: '{{fields.title}}'
-            fields:
-              - {label: Título, name: title, widget: string}
-              - {label: Visible, name: visible, widget: boolean, default: true}
-              - {label: Foto de portada, name: cover, widget: image}
-              - label: Fotografías
-                name: photos
-                widget: list
-                fields:
-                  - {label: Imagen, name: image, widget: image}
-                  - {label: Título opcional, name: title, widget: string, required: false}
-                  - {label: Descripción breve, name: caption, widget: string, required: false, hint: "Ejemplo: Enigma, Teatro Caupolicán 2025"}

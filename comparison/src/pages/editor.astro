@@ -1,0 +1,9 @@
+---
+import Editor from '../components/Editor.svelte';
+import portfolio from '../../../content/portfolio.json';
+---
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="robots" content="noindex,nofollow"/><title>Administración de galerías</title></head><body><header><strong>Michelle Cepeda · Administración</strong><a href="../admin/">Gestor de contenido</a></header><main><noscript>Activa JavaScript para utilizar el editor.</noscript><Editor client:load initial={portfolio}/></main></body></html>
+<style is:global>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f7;color:#24232b;font:15px system-ui,sans-serif}header{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#605875;color:white;padding:20px 32px;flex-wrap:wrap}header a{color:white}main{max-width:1400px;margin:24px auto;padding:24px;background:white;border-radius:12px}button,select,input{font:inherit;border:1px solid #c9c5d0;border-radius:6px;padding:8px}button{cursor:pointer;background:#f1eef6}button:disabled{opacity:.5;cursor:default}img{max-width:100%}a{color:#605875}
+</style>

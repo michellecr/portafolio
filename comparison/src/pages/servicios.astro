@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import site from '../../../content/site.json';
+const s=site.services;
+---
+<Base title="Servicios" active="Servicios"><main class="page"><p class="eyebrow pink">{s.eyebrow}</p><h1>{s.title}</h1><div class="services-grid">{[1,2,3,4].map(i=><article class="service-detail"><span class:list={['service-icon',i===2?'icon-purple':'icon-pink']} aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="2"/><circle cx="12" cy="12" r="4"/></svg></span><div><h2>{s['item_'+i+'_title']}</h2><p>{s['item_'+i+'_text']}</p></div></article>)}</div></main></Base>
