@@ -2,7 +2,7 @@
 import {rows} from '../lib/rows.js';
 import PhotoSwipe from 'photoswipe';import {onDestroy} from 'svelte';import 'photoswipe/style.css';
 export let media={};export let groups=[];export let intro={};let group=null,parent=null,ratios={},width=900;
-const raw='https://raw.githubusercontent.com/michellecr/portafolio/feature/astro-svelte/uploads/';
+const raw='https://raw.githubusercontent.com/michellecr/portafolio/main/uploads/';
 const original=p=>p?.startsWith('http')?p:p?raw+encodeURIComponent(p.split('/').pop()):'';
 const src=p=>media[p]?.thumb||original(p);
 $: blocks=group?.blocks?.length?group.blocks:[{photos:group?.photos||[],count:3}];
