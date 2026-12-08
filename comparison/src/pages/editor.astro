@@ -1,0 +1,6 @@
+---
+import Base from '../layouts/Base.astro';
+import Editor from '../components/Editor.svelte';
+import portfolio from '../../../content/portfolio.json';
+---
+<Base title="Editor visual"><main class="page"><Editor client:only="svelte" initial={portfolio}/></main></Base>
