@@ -1,11 +1,11 @@
 <script>
+import {rows} from '../lib/rows.js';
 import PhotoSwipe from 'photoswipe';import {onDestroy} from 'svelte';import 'photoswipe/style.css';
 export let groups=[];export let intro={};let group=null,parent=null,ratios={},width=900;
 const raw='https://raw.githubusercontent.com/michellecr/portafolio/feature/astro-svelte/uploads/';
 const src=p=>p?.startsWith('http')?p:p?raw+encodeURIComponent(p.split('/').pop()):'';
 $: blocks=group?.blocks?.length?group.blocks:[{photos:group?.photos||[],count:3}];
 $: photos=blocks.flatMap(b=>b.photos||[]);
-function rows(ps,count,w,gap,r){const result=[];for(let i=0;i<ps.length;i+=count){const row=ps.slice(i,i+count);const rs=row.map(p=>p.ratio||r[p.image]||1.5);const h=(w-gap*(row.length-1))/rs.reduce((a,b)=>a+b,0);result.push(row.map((p,j)=>({p,w:h*rs[j],h})));}return result}
 let viewer=null;
 onDestroy(()=>{viewer?.destroy();viewer=null});
 function open(p){if(viewer)return;const list=[...photos];const index=list.indexOf(p);if(index<0)return;const items=list.map(x=>{const ratio=x.ratio||ratios[x.image]||1.5;const im=Array.from(document.querySelectorAll('.portfolio-photo img')).find(el=>el.src===src(x.image));return {src:src(x.image),width:im?.naturalWidth||Math.round(1200*ratio),height:im?.naturalHeight||1200,alt:x.caption||x.title||''}});const pswp=new PhotoSwipe({dataSource:items,index,returnFocus:true});viewer=pswp;pswp.on('uiRegister',()=>{pswp.ui.registerElement({name:'caption',order:9,isButton:false,appendTo:'root',onInit:(el,instance)=>{el.style.cssText='position:absolute;bottom:12px;color:white;text-align:center;width:100%;pointer-events:none';const update=()=>el.textContent=list[instance.currIndex]?.caption||list[instance.currIndex]?.title||'';instance.on('change',update);update()}})});pswp.on('destroy',()=>{if(viewer===pswp)viewer=null});pswp.init()}
