@@ -1,12 +1,12 @@
 <script>
+import {rows} from '../lib/rows.js';
 export let initial;let data=structuredClone(initial),gi=0,si=-1,preview=false,drag=null,urls={},width=900;
-$: group=data.groups[gi];$: current=si<0?group:group.sessions[si];$: blocks=current.blocks?.length?current.blocks:[{name:'',count:3,photos:current.photos||[]}];
+$: group=data.groups[gi];$: current=si<0?group:group.sessions[si];$: blocks=Array.isArray(current.blocks)?current.blocks:[{name:'',count:3,photos:current.photos||[]}];
 function change(fn){current.blocks??=blocks;fn();current.photos=current.blocks.flatMap(b=>b.photos);data={...data}}
 function source(p){return urls[p.image]||'https://raw.githubusercontent.com/michellecr/portafolio/feature/astro-svelte/uploads/'+encodeURIComponent(p.image.split('/').pop())}
 async function add(b,files){for(const f of files){if(!f.type.startsWith('image/'))continue;const u=URL.createObjectURL(f),im=new Image();im.src=u;try{await im.decode()}catch{URL.revokeObjectURL(u);continue}const p={image:f.name,title:'',caption:'',ratio:im.naturalWidth/im.naturalHeight};urls={...urls,[p.image]:u};change(()=>b.photos.push(p))}}
 function move(b,i){if(!drag)return;const {block,index}=drag;change(()=>{const p=block.photos.splice(index,1)[0];b.photos.splice(block===b&&index<i?i-1:i,0,p)});drag=null}
 function session(){const title=prompt('Nombre de sesión');if(!title)return;(group.sessions??=[]).push({title,visible:true,photos:[],cover:''});si=group.sessions.length-1;data={...data}}
-function rows(ps,n,w,g){const out=[];for(let i=0;i<ps.length;i+=n){const row=ps.slice(i,i+n),h=(w-g*(row.length-1))/row.reduce((a,p)=>a+(p.ratio||1.5),0);out.push(row.map((p,j)=>({p,i:i+j,w:h*(p.ratio||1.5),h})));}return out}
 </script>
 <h1>Editor visual de prueba</h1><p>Modo local: no publica ni modifica GitHub.</p><select bind:value={gi} onchange={()=>si=-1}>{#each data.groups as g,i}<option value={i}>{g.title}</option>{/each}</select><select bind:value={si}><option value={-1}>Fotos directas</option>{#each group.sessions||[] as s,i}<option value={i}>{s.title}</option>{/each}</select><button onclick={session}>Nueva sesión</button><button onclick={()=>preview=!preview}>{preview?'Editar':'Vista previa'}</button><button onclick={()=>{data=structuredClone(initial);si=-1;gi=0}}>Descartar</button>
 {#if !preview}<button onclick={()=>change(()=>current.blocks.push({name:'',count:3,photos:[]}))}>+ Agregar cuadrícula</button><label>Separación fotos <input type="range" min="0" max="20" value={current.gap??4} oninput={e=>change(()=>current.gap=+e.currentTarget.value)}/></label><label>Separación cuadrículas <input type="range" min="0" max="80" value={current.sectionGap??40} oninput={e=>change(()=>current.sectionGap=+e.currentTarget.value)}/></label>{/if}
