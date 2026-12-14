@@ -582,129 +582,194 @@
       "cover": "/portafolio/uploads/foto-2-2.jpg",
       "photos": [
         {
-          "image": "/portafolio/uploads/foto-6.jpg",
+          "image": "/uploads/04b6ffa7-1a04-4e67-a228-299bd5081dd4-Preboda-3.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/e052681f-5259-4a7a-9081-9b6e14617d94-Preboda-4.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
         },
         {
           "image": "/portafolio/uploads/foto-3.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 1.5001370238421485,
+          "rowBreak": false
+        },
+        {
+          "image": "/portafolio/uploads/foto-6.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.6665892732760622,
+          "rowBreak": false
         },
         {
           "image": "/portafolio/uploads/foto-4-20260907-155131-01-c41c8fd3.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 1.5,
+          "rowBreak": true
         },
         {
           "image": "/portafolio/uploads/foto-6-20260907-155146-01-ffd0f3da.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 1.5
         },
         {
           "image": "/portafolio/uploads/foto-3-20260908-015134-01-fcde25bd.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 1.5,
+          "rowBreak": true
         },
         {
           "image": "/portafolio/uploads/foto-2-20260908-015145-01-38d9dc0e.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 0.6666666666666666
         },
         {
           "image": "/portafolio/uploads/foto-47-20261002-231926-01-a0e6d79b.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 0.66650390625,
+          "rowBreak": true
         },
         {
           "image": "/portafolio/uploads/foto-49-20261002-231746-01-9b6b174e.jpg",
           "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-38-20261002-232446-01-d1e1c8b8.jpg",
-          "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 1.5003663003663004
         },
         {
           "image": "/portafolio/uploads/foto-26-20261104-122342-01-cb35aeec.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/portafolio/uploads/foto-38-20261002-232446-01-d1e1c8b8.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625,
+          "rowBreak": false
         },
         {
           "image": "/portafolio/uploads/foto-1-2-20261003-000216-01-852364db.jpg",
           "title": "",
-          "caption": ""
+          "caption": "",
+          "ratio": 0.66650390625,
+          "rowBreak": true
         },
         {
           "image": "/portafolio/uploads/foto-1-20261003-000228-01-735fdb53.jpg",
           "title": "",
-          "caption": ""
-        },
+          "caption": "",
+          "ratio": 1.5003663003663004
+        }
+      ],
+      "blocks": [
         {
-          "image": "/portafolio/uploads/foto-2-1.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-3-20261016-011913-01-901c940e.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-4-20261016-011933-01-9390e1b2.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-6-20261016-012107-01-b7d5b01d.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-1-2-20261026-021223-01-19b518b6.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-10-20261104-121609-01-a5a56d7b.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-8-20261104-121628-01-7abad977.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-2-2.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-20261104-121715-01-9c3dd7c0.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-4-20261104-121800-01-5b6e1925.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-2-20261104-121820-01-cfc9419b.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-5-20261104-121727-01-f50b3467.jpg",
-          "title": "",
-          "caption": ""
-        },
-        {
-          "image": "/portafolio/uploads/foto-4-20261104-121843-01-1718b7f9.jpg",
-          "title": "",
-          "caption": ""
+          "name": "",
+          "count": 2,
+          "photos": [
+            {
+              "image": "/uploads/04b6ffa7-1a04-4e67-a228-299bd5081dd4-Preboda-3.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/e052681f-5259-4a7a-9081-9b6e14617d94-Preboda-4.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/portafolio/uploads/foto-3.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5001370238421485,
+              "rowBreak": false
+            },
+            {
+              "image": "/portafolio/uploads/foto-6.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.6665892732760622,
+              "rowBreak": false
+            },
+            {
+              "image": "/portafolio/uploads/foto-4-20260907-155131-01-c41c8fd3.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5,
+              "rowBreak": true
+            },
+            {
+              "image": "/portafolio/uploads/foto-6-20260907-155146-01-ffd0f3da.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5
+            },
+            {
+              "image": "/portafolio/uploads/foto-3-20260908-015134-01-fcde25bd.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5,
+              "rowBreak": true
+            },
+            {
+              "image": "/portafolio/uploads/foto-2-20260908-015145-01-38d9dc0e.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.6666666666666666
+            },
+            {
+              "image": "/portafolio/uploads/foto-47-20261002-231926-01-a0e6d79b.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625,
+              "rowBreak": true
+            },
+            {
+              "image": "/portafolio/uploads/foto-49-20261002-231746-01-9b6b174e.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/portafolio/uploads/foto-26-20261104-122342-01-cb35aeec.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/portafolio/uploads/foto-38-20261002-232446-01-d1e1c8b8.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625,
+              "rowBreak": false
+            },
+            {
+              "image": "/portafolio/uploads/foto-1-2-20261003-000216-01-852364db.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625,
+              "rowBreak": true
+            },
+            {
+              "image": "/portafolio/uploads/foto-1-20261003-000228-01-735fdb53.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            }
+          ]
         }
       ]
     },
