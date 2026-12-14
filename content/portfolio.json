@@ -8,7 +8,8 @@
         {
           "image": "/portafolio/uploads/enigma-15.jpg",
           "title": "",
-          "caption": "Enigma, Teatro Caupolicán 2025"
+          "caption": "Enigma, Teatro Caupolicán 2025",
+          "ratio": 1.499267935578331
         },
         {
           "image": "/portafolio/uploads/enforcer_letalis-2.jpg",
@@ -776,7 +777,7 @@
     {
       "title": "Moda y editorial",
       "visible": true,
-      "cover": "",
+      "cover": "/uploads/f4400b92-9812-46d8-9fb0-6fa904dddb3c-foto-8.jpg",
       "photos": [
         {
           "image": "/uploads/8dcfbb90-2f9b-4546-a99a-8c8564bdc939-foto.jpg",
