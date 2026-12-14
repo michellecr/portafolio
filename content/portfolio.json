@@ -168,39 +168,396 @@
       "cover": "/portafolio/uploads/foto-31.jpg",
       "photos": [
         {
-          "image": "/portafolio/uploads/foto-12.jpg",
+          "image": "/uploads/9066d12b-0839-404c-8334-cd7e8a37ca6e-Preboda-3.jpg",
           "title": "",
-          "caption": "Sesión de preboda"
+          "caption": "",
+          "ratio": 0.66650390625
         },
         {
-          "image": "/portafolio/uploads/foto-11.jpg",
+          "image": "/uploads/8980be55-3b65-448b-8e39-c3bc27796664-Preboda-6.jpg",
           "title": "",
-          "caption": "Sesión de preboda"
+          "caption": "",
+          "ratio": 0.66650390625
         },
         {
-          "image": "/portafolio/uploads/foto-13.jpg",
+          "image": "/uploads/c959fa0a-e836-401e-b3b9-1aedd3b87970-Preboda-8.jpg",
           "title": "",
-          "caption": "Sesión de preboda"
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/359b84a0-f9c0-4978-9d9e-1081451c5628-Preboda-11.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/d597209f-0d82-4ccd-8bd3-7cfbd5fd37a9-Preboda-4.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/8eff054a-e819-412d-b2ea-9da95e996694-Preboda-14.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/28b91edc-370c-4850-a51c-c4a3fac6fd9b-Preboda-23.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/ee945a64-06f3-4c8f-b7fd-b579a4bf8dde-Preboda-26.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/c4cdbc73-0a37-4cd1-8ace-428590fc5496-Preboda-24.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/4a9e529f-68ae-4c37-a6c7-0fa9afcf3375-Preboda-29.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/a802fd71-601f-40f0-adf7-ca9897e19867-Preboda-31.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/99fbb8a8-fbe6-4673-b25e-97465138aeeb-Preboda-35.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/9c478cd1-35c2-401c-93b9-8addb77a5f29-Preboda-68.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.66650390625
+        },
+        {
+          "image": "/uploads/9833664f-5812-4d9d-83c2-88fea90a9ea0-Preboda-60.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/3409b536-a533-473c-8137-6f91409cdc67-Preboda-67.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/b41c4f98-11dd-4ce9-b01c-adaeea210791-Preboda-58.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/bab20bbb-b1a0-4155-b4b5-4bed62692cdf-Civil-5.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/46aa29ce-0f83-4c63-9097-c04124d7b1f4-Civil-7.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/105263fa-5178-42e0-acf6-d52acf8f40a0-Civil-8.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/0f666495-7cb8-4f60-b845-43c1cafe3937-Civil-9.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/0dbae916-bf86-41d9-8006-d8887cc85fd3-Civil-14.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/4a901d63-f8f8-4f9c-b802-66acbeb6303c-Civil-19.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/uploads/d035990e-5eaa-452d-9412-0147cc4574df-Civil-23.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5003663003663004
         },
         {
           "image": "/portafolio/uploads/foto-31.jpg",
           "title": "",
-          "caption": "Matrimonio Civil"
-        },
-        {
-          "image": "/portafolio/uploads/foto-33.jpg",
-          "title": "",
-          "caption": "Matrimonio Civil"
+          "caption": "Matrimonio Civil",
+          "ratio": 1.5003663003663004
         },
         {
           "image": "/portafolio/uploads/foto-32.jpg",
           "title": "",
-          "caption": "Matrimonio Civil"
+          "caption": "Matrimonio Civil",
+          "ratio": 1.5003663003663004
         },
         {
           "image": "/portafolio/uploads/foto-34.jpg",
           "title": "",
-          "caption": "Matrimonio Civil"
+          "caption": "Matrimonio Civil",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/portafolio/uploads/foto-33.jpg",
+          "title": "",
+          "caption": "Matrimonio Civil",
+          "ratio": 1.5003663003663004
+        },
+        {
+          "image": "/portafolio/uploads/foto-12.jpg",
+          "title": "",
+          "caption": "Sesión de preboda",
+          "ratio": 1.5025678650036685
+        },
+        {
+          "image": "/portafolio/uploads/foto-11.jpg",
+          "title": "",
+          "caption": "Sesión de preboda",
+          "ratio": 0.66552734375
+        },
+        {
+          "image": "/portafolio/uploads/foto-13.jpg",
+          "title": "",
+          "caption": "Sesión de preboda",
+          "ratio": 1.5025678650036685
+        }
+      ],
+      "blocks": [
+        {
+          "name": "Sesión preboda",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/9066d12b-0839-404c-8334-cd7e8a37ca6e-Preboda-3.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/8980be55-3b65-448b-8e39-c3bc27796664-Preboda-6.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/c959fa0a-e836-401e-b3b9-1aedd3b87970-Preboda-8.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/359b84a0-f9c0-4978-9d9e-1081451c5628-Preboda-11.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/d597209f-0d82-4ccd-8bd3-7cfbd5fd37a9-Preboda-4.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/8eff054a-e819-412d-b2ea-9da95e996694-Preboda-14.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/28b91edc-370c-4850-a51c-c4a3fac6fd9b-Preboda-23.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/ee945a64-06f3-4c8f-b7fd-b579a4bf8dde-Preboda-26.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/c4cdbc73-0a37-4cd1-8ace-428590fc5496-Preboda-24.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/4a9e529f-68ae-4c37-a6c7-0fa9afcf3375-Preboda-29.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/a802fd71-601f-40f0-adf7-ca9897e19867-Preboda-31.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/99fbb8a8-fbe6-4673-b25e-97465138aeeb-Preboda-35.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/9c478cd1-35c2-401c-93b9-8addb77a5f29-Preboda-68.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.66650390625
+            },
+            {
+              "image": "/uploads/9833664f-5812-4d9d-83c2-88fea90a9ea0-Preboda-60.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/3409b536-a533-473c-8137-6f91409cdc67-Preboda-67.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/b41c4f98-11dd-4ce9-b01c-adaeea210791-Preboda-58.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/bab20bbb-b1a0-4155-b4b5-4bed62692cdf-Civil-5.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/46aa29ce-0f83-4c63-9097-c04124d7b1f4-Civil-7.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/105263fa-5178-42e0-acf6-d52acf8f40a0-Civil-8.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/0f666495-7cb8-4f60-b845-43c1cafe3937-Civil-9.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/0dbae916-bf86-41d9-8006-d8887cc85fd3-Civil-14.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/4a901d63-f8f8-4f9c-b802-66acbeb6303c-Civil-19.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/uploads/d035990e-5eaa-452d-9412-0147cc4574df-Civil-23.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5003663003663004
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 2,
+          "photos": [
+            {
+              "image": "/portafolio/uploads/foto-31.jpg",
+              "title": "",
+              "caption": "Matrimonio Civil",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/portafolio/uploads/foto-32.jpg",
+              "title": "",
+              "caption": "Matrimonio Civil",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/portafolio/uploads/foto-34.jpg",
+              "title": "",
+              "caption": "Matrimonio Civil",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/portafolio/uploads/foto-33.jpg",
+              "title": "",
+              "caption": "Matrimonio Civil",
+              "ratio": 1.5003663003663004
+            },
+            {
+              "image": "/portafolio/uploads/foto-12.jpg",
+              "title": "",
+              "caption": "Sesión de preboda",
+              "ratio": 1.5025678650036685
+            },
+            {
+              "image": "/portafolio/uploads/foto-11.jpg",
+              "title": "",
+              "caption": "Sesión de preboda",
+              "ratio": 0.66552734375
+            },
+            {
+              "image": "/portafolio/uploads/foto-13.jpg",
+              "title": "",
+              "caption": "Sesión de preboda",
+              "ratio": 1.5025678650036685
+            }
+          ]
         }
       ]
     },
