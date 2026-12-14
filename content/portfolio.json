@@ -777,7 +777,238 @@
       "title": "Moda y editorial",
       "visible": true,
       "cover": "",
-      "photos": []
+      "photos": [
+        {
+          "image": "/uploads/8dcfbb90-2f9b-4546-a99a-8c8564bdc939-foto.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/62437978-884f-4228-8b8d-7fba85e10f6e-foto-4.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.4997070884592854
+        },
+        {
+          "image": "/uploads/4946baaf-d655-4ed8-ad25-80217a17c764-foto-2.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/f4400b92-9812-46d8-9fb0-6fa904dddb3c-foto-8.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/181aab4e-a7e1-4389-9531-abcd4318f1fc-foto-9.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/87a7f45f-9de4-48e3-8a71-0909fb480667-foto-5.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.6666666666666666
+        },
+        {
+          "image": "/uploads/79b86800-ee01-4c14-9c4f-c0932b695f02-foto-6.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.6666666666666666
+        },
+        {
+          "image": "/uploads/36db2d27-3b65-46b7-9626-f71b034ed2fa-foto-15.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.6666666666666666
+        },
+        {
+          "image": "/uploads/90c2d86a-2a31-43a4-887e-2a115c5e9586-foto-4.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/52221fea-69cd-4b93-90f0-a543af7bc69f-foto-3.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.4997070884592854
+        },
+        {
+          "image": "/uploads/fb1a21b9-8d85-4c61-ab56-8b20a93bbfb5-foto-5.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/3d3ebfa5-d52c-4502-abbc-b2512b8baac9-foto-8.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.4997070884592854
+        },
+        {
+          "image": "/uploads/314a82ff-2ad4-4da0-b39f-3cd1ca731931-foto-9.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/21aed493-7839-46e5-acab-b8fedc6cefdf-foto-10.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666815144766147
+        },
+        {
+          "image": "/uploads/b6aec6da-7502-4f7f-8419-b3f89bf9bde6-foto.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        },
+        {
+          "image": "/uploads/48498503-7bc1-4f82-a4f0-555bcd6addf3-foto-2.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 0.666796875
+        }
+      ],
+      "blocks": [
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/8dcfbb90-2f9b-4546-a99a-8c8564bdc939-foto.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            },
+            {
+              "image": "/uploads/62437978-884f-4228-8b8d-7fba85e10f6e-foto-4.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.4997070884592854
+            },
+            {
+              "image": "/uploads/4946baaf-d655-4ed8-ad25-80217a17c764-foto-2.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/f4400b92-9812-46d8-9fb0-6fa904dddb3c-foto-8.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            },
+            {
+              "image": "/uploads/181aab4e-a7e1-4389-9531-abcd4318f1fc-foto-9.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/87a7f45f-9de4-48e3-8a71-0909fb480667-foto-5.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.6666666666666666
+            },
+            {
+              "image": "/uploads/79b86800-ee01-4c14-9c4f-c0932b695f02-foto-6.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.6666666666666666
+            },
+            {
+              "image": "/uploads/36db2d27-3b65-46b7-9626-f71b034ed2fa-foto-15.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.6666666666666666
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/90c2d86a-2a31-43a4-887e-2a115c5e9586-foto-4.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            },
+            {
+              "image": "/uploads/52221fea-69cd-4b93-90f0-a543af7bc69f-foto-3.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.4997070884592854
+            },
+            {
+              "image": "/uploads/fb1a21b9-8d85-4c61-ab56-8b20a93bbfb5-foto-5.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/3d3ebfa5-d52c-4502-abbc-b2512b8baac9-foto-8.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.4997070884592854
+            },
+            {
+              "image": "/uploads/314a82ff-2ad4-4da0-b39f-3cd1ca731931-foto-9.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            },
+            {
+              "image": "/uploads/21aed493-7839-46e5-acab-b8fedc6cefdf-foto-10.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666815144766147
+            }
+          ]
+        },
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/uploads/b6aec6da-7502-4f7f-8419-b3f89bf9bde6-foto.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            },
+            {
+              "image": "/uploads/48498503-7bc1-4f82-a4f0-555bcd6addf3-foto-2.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 0.666796875
+            }
+          ]
+        }
+      ]
     },
     {
       "title": "Viajes",
