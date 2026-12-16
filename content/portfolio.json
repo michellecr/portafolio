@@ -971,22 +971,70 @@
         {
           "image": "/portafolio/uploads/foto-1-2.jpg",
           "title": "",
-          "caption": "Sesión de embarazo en pareja"
+          "caption": "Sesión de embarazo en pareja",
+          "ratio": 0.66552734375
+        },
+        {
+          "image": "/uploads/8cd6d6b3-d0c3-458b-a2b4-a836b5351ad4-foto-1.jpg",
+          "title": "",
+          "caption": "",
+          "ratio": 1.5025678650036685
         },
         {
           "image": "/portafolio/uploads/foto-24.jpg",
           "title": "",
-          "caption": "Sesión de embarazo en pareja"
+          "caption": "Sesión de embarazo en pareja",
+          "ratio": 0.66552734375
         },
         {
           "image": "/portafolio/uploads/foto-1-20260908-020105-01-cdc21c2e.jpg",
           "title": "",
-          "caption": "Sesión de cumpleaños infantil"
+          "caption": "Sesión de cumpleaños infantil",
+          "ratio": 1.5
         },
         {
           "image": "/portafolio/uploads/foto-2-20260908-020336-01-25b543ce.jpg",
           "title": "",
-          "caption": "Sesión de cumpleaños infantil"
+          "caption": "Sesión de cumpleaños infantil",
+          "ratio": 1.5
+        }
+      ],
+      "blocks": [
+        {
+          "name": "",
+          "count": 3,
+          "photos": [
+            {
+              "image": "/portafolio/uploads/foto-1-2.jpg",
+              "title": "",
+              "caption": "Sesión de embarazo en pareja",
+              "ratio": 0.66552734375
+            },
+            {
+              "image": "/uploads/8cd6d6b3-d0c3-458b-a2b4-a836b5351ad4-foto-1.jpg",
+              "title": "",
+              "caption": "",
+              "ratio": 1.5025678650036685
+            },
+            {
+              "image": "/portafolio/uploads/foto-24.jpg",
+              "title": "",
+              "caption": "Sesión de embarazo en pareja",
+              "ratio": 0.66552734375
+            },
+            {
+              "image": "/portafolio/uploads/foto-1-20260908-020105-01-cdc21c2e.jpg",
+              "title": "",
+              "caption": "Sesión de cumpleaños infantil",
+              "ratio": 1.5
+            },
+            {
+              "image": "/portafolio/uploads/foto-2-20260908-020336-01-25b543ce.jpg",
+              "title": "",
+              "caption": "Sesión de cumpleaños infantil",
+              "ratio": 1.5
+            }
+          ]
         }
       ]
     },
