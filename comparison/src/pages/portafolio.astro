@@ -1,23 +1,56 @@
 ---
+import {Image} from 'astro:assets';
 import {mediaFor} from '../lib/media.js';
 import Base from '../layouts/Base.astro';
 import Gallery from '../components/Gallery.svelte';
 import portfolio from '../../../content/portfolio.json';
 import site from '../../../content/site.json';
 const media=await mediaFor(portfolio.groups);
+const base=import.meta.env.BASE_URL.replace(/\/$/,'')+'/';
+const cover=site.portfolio.cover_image || '';
+const files=import.meta.glob('../../../uploads/*.{jpg,jpeg,png,webp,JPG,JPEG,PNG,WEBP}',{eager:true,import:'default'});
+const coverImage=cover && files['../../../uploads/'+cover.split('/').pop()];
 ---
 <Base title="Portafolio" active="Portafolio">
-  <main class="page portfolio-page">
-    <Gallery client:load {media} groups={portfolio.groups} intro={site.portfolio}/>
+  <main class="portfolio-page">
+    {coverImage && (
+      <div class="portfolio-cover">
+        <Image src={coverImage}
+          alt={site.portfolio.cover_alt || 'Fotografía de un espectáculo en vivo'}
+          class="cover-photo" widths={[480,768,1200,1600,1920]}
+          sizes="100vw" format="webp" quality={88}
+          loading="eager" fetchpriority="high" decoding="async"/>
+        <img class="cover-logo" src={base+'assets/logo-vector.svg'} alt="" aria-hidden="true"/>
+      </div>
+    )}
+    <div class="page portfolio-content">
+      <Gallery client:load {media} groups={portfolio.groups} intro={site.portfolio}/>
+    </div>
   </main>
 </Base>
 <style>
-  .page.portfolio-page {
-    width:100%;
-    max-width:1560px;
+  .portfolio-page{width:100%;max-width:none}
+  .portfolio-cover{
+    width:100%;height:clamp(420px,72vh,820px);height:clamp(420px,72svh,820px);
+    position:relative;overflow:hidden;isolation:isolate;background:#151423
+  }
+  .cover-photo{
+    display:block;width:100%;height:100%;object-fit:cover;object-position:center 43%;
+  }
+  .cover-logo{
+    position:absolute;right:clamp(24px,6vw,100px);bottom:clamp(24px,6vh,70px);
+    width:clamp(108px,13vw,190px);height:auto;
+    filter:drop-shadow(0 2px 9px rgba(0,0,0,.55));
+    pointer-events:none;
+  }
+  .page.portfolio-content{
+    width:100%;max-width:1560px;
     padding:clamp(28px,3.5vw,54px) clamp(16px,4vw,56px) 72px;
   }
   @media(max-width:760px){
-    .page.portfolio-page{padding:28px 14px 44px}
+    .portfolio-cover{height:clamp(260px,66vw,480px)}
+    .cover-photo{object-position:50% 43%}
+    .cover-logo{width:clamp(66px,18vw,110px);right:18px;bottom:14px}
+    .page.portfolio-content{padding:28px 14px 44px}
   }
 </style>

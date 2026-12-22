@@ -63,6 +63,8 @@ collections:
               - {label: Etiqueta superior, name: eyebrow, widget: string}
               - {label: Título, name: title, widget: string}
               - {label: Texto introductorio, name: intro, widget: text}
+              - {label: Fotografía principal del portafolio, name: cover_image, widget: image, required: false}
+              - {label: Texto alternativo de portada, name: cover_alt, widget: string, required: false}
           - label: Servicios
             name: services
             widget: object
