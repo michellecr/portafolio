@@ -6,4 +6,18 @@ import portfolio from '../../../content/portfolio.json';
 import site from '../../../content/site.json';
 const media=await mediaFor(portfolio.groups);
 ---
-<Base title="Portafolio" active="Portafolio"><main class="page"><Gallery client:load {media} groups={portfolio.groups} intro={site.portfolio}/></main></Base>
+<Base title="Portafolio" active="Portafolio">
+  <main class="page portfolio-page">
+    <Gallery client:load {media} groups={portfolio.groups} intro={site.portfolio}/>
+  </main>
+</Base>
+<style>
+  .page.portfolio-page {
+    width:100%;
+    max-width:1560px;
+    padding:clamp(28px,3.5vw,54px) clamp(16px,4vw,56px) 72px;
+  }
+  @media(max-width:760px){
+    .page.portfolio-page{padding:28px 14px 44px}
+  }
+</style>
