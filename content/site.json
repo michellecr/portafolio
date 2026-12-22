@@ -24,7 +24,9 @@
   "portfolio": {
     "eyebrow": "PORTAFOLIO",
     "title": "Historias en imágenes.",
-    "intro": "Explora cada grupo y abre la galería para recorrer sus fotografías."
+    "intro": "Explora cada grupo y abre la galería para recorrer sus fotografías.",
+    "cover_image": "/uploads/foto-2-20261107-003220-01-7a0b071d.jpg",
+    "cover_alt": "Cantante en el escenario con iluminación azul y morada"
   },
   "services": {
     "eyebrow": "SERVICIOS",
